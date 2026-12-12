@@ -177,6 +177,6 @@
 
 ---
 
-*More here [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) - just a list.*
+*More here [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) - just a list.*
 
 ---
